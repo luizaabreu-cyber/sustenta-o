@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<!-- saved from url=(0053)file:///C:/Users/luizaabreu/Downloads/Untitled-1.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sustentação Oral – Caso 4 · v3</title>
+<link href="./Sustentação Oral – Caso 4 · v3_files/css2" rel="stylesheet">
+<style>
+  :root {
+    --bg: #faf8f4;
+    --paper: #ffffff;
+    --ink: #1c1a17;
+    --muted: #6b6355;
+    --gold: #8a6e2a;
+    --rule: #d8d0c0;
+    --accent: #6b2020;
+    --blue: #1a3a5c;
+    --highlight-bg: #f5f0e2;
+    --side: #b0a890;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 17px;
+    line-height: 1.9;
+    min-height: 100vh;
+  }
+
+  /* ── PAGE SHELL ── */
+  .shell {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 60px 48px 100px;
+  }
+
+  /* ── MASTHEAD ── */
+  .masthead {
+    text-align: center;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 28px;
+    margin-bottom: 36px;
+  }
+
+  .masthead .tribunal {
+    font-size: 11px;
+    letter-spacing: 3.5px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+
+  .masthead h1 {
+    font-family: 'Libre Baskerville', Georgia, serif;
+    font-size: 1.55rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 16px;
+  }
+
+  .case-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+    text-align: left;
+    margin-top: 8px;
+  }
+
+  .case-table td {
+    padding: 4px 10px 4px 0;
+    vertical-align: top;
+    line-height: 1.5;
+  }
+
+  .case-table td:first-child {
+    font-weight: 700;
+    font-family: 'Libre Baskerville', serif;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--muted);
+    white-space: nowrap;
+    padding-right: 16px;
+  }
+
+  /* ── TIMER ── */
+  .timer-bar {
+    background: var(--ink);
+    color: #f0ece0;
+    padding: 14px 22px;
+    margin-bottom: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .timer-label-wrap { font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; opacity: .6; }
+
+  #timerDisplay {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 2.2rem;
+    letter-spacing: 3px;
+    color: #d4b96a;
+    min-width: 90px;
+    text-align: center;
+    transition: color .4s;
+  }
+
+  #timerDisplay.warn { color: #e08030; }
+  #timerDisplay.crit { color: #c03030; animation: pulse 1s infinite; }
+
+  @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.45} }
+
+  .t-btns { display: flex; gap: 8px; }
+
+  .t-btn {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,.25);
+    color: rgba(255,255,255,.75);
+    padding: 7px 15px;
+    font-family: 'Libre Baskerville', serif;
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all .2s;
+  }
+
+  .t-btn:hover { border-color: #d4b96a; color: #d4b96a; }
+  .t-btn.go { border-color: #d4b96a; color: #d4b96a; }
+
+  .progress-wrap { width: 100%; height: 2px; background: rgba(255,255,255,.15); order: 10; }
+  .progress-fill { height: 100%; background: #d4b96a; width: 100%; transition: width .9s linear, background .5s; }
+
+  /* ── DOCUMENT BODY ── */
+  .doc-body {
+    font-size: 1.02rem;
+    line-height: 2;
+    color: var(--ink);
+    text-align: justify;
+    hyphens: auto;
+  }
+
+  /* Saudação */
+  .saudacao {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 0.82rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 1.9;
+    color: var(--ink);
+    margin-bottom: 36px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  /* Parágrafos */
+  .doc-body p {
+    text-indent: 3em;
+    margin-bottom: 0;
+  }
+
+  /* Títulos de seção — discretos, inline */
+  .section-marker {
+    display: block;
+    font-family: 'Libre Baskerville', serif;
+    font-size: 0.72rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-indent: 0;
+    margin-top: 42px;
+    margin-bottom: 10px;
+    border-top: 1px solid var(--rule);
+    padding-top: 16px;
+  }
+
+  .section-marker span {
+    background: var(--bg);
+    padding-right: 10px;
+  }
+
+  /* Destaque inline (negrito jurídico) */
+  .doc-body strong {
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  /* Destaque doutrinário / retórico */
+  .doc-body em {
+    font-style: italic;
+  }
+
+  /* Citação de norma */
+  .norma {
+    font-style: normal;
+    font-weight: 500;
+    color: var(--blue);
+  }
+
+  /* Frase de efeito — bloco centralizado discreto */
+  .destaque-frase {
+    text-indent: 0 !important;
+    text-align: center;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--accent);
+    margin: 32px 60px !important;
+    line-height: 1.7;
+  }
+
+  /* Pedido final */
+  .pedido {
+    margin-top: 44px;
+    padding-top: 22px;
+    border-top: 2px solid var(--ink);
+    font-size: 1rem;
+    line-height: 1.9;
+  }
+
+  .pedido p {
+    text-indent: 3em;
+    margin-bottom: 0;
+  }
+
+  /* Muito obrigado */
+  .encerramento {
+    text-align: center;
+    font-family: 'Libre Baskerville', serif;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 44px;
+    padding-top: 18px;
+    border-top: 1px solid var(--rule);
+  }
+
+  /* Referências */
+  .referencias {
+    margin-top: 56px;
+    padding-top: 22px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .referencias h2 {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 0.78rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 18px;
+  }
+
+  .ref-item {
+    font-size: 0.88rem;
+    line-height: 1.75;
+    margin-bottom: 10px;
+    color: var(--muted);
+    padding-left: 20px;
+    text-indent: -20px;
+  }
+
+  .ref-item strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  /* Footer */
+  .doc-footer {
+    margin-top: 60px;
+    padding-top: 16px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--side);
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  @media (max-width: 580px) {
+    .shell { padding: 36px 22px 80px; }
+    .masthead h1 { font-size: 1.2rem; }
+    .destaque-frase { margin: 24px 10px !important; }
+    .timer-bar { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <!-- MASTHEAD -->
+  <div class="masthead">
+    <div class="tribunal">Juizado Especial Cível — Turma Recursal</div>
+    <h1>Roteiro de Sustentação Oral</h1>
+    <table class="case-table">
+      <tbody><tr><td>Recurso</td><td>Recurso Inominado — Caso 4: O Barulho do Vizinho</td></tr>
+      <tr><td>Recorrentes</td><td>Vizinha do andar superior e Condomínio</td></tr>
+      <tr><td>Recorrido</td><td>Paulo Junior</td></tr>
+      <tr><td>Teses</td><td>Cerceamento de defesa (indeferimento de perícia) e ausência de dano moral indenizável</td></tr>
+      <tr><td>Tempo</td><td>5 minutos</td></tr>
+    </tbody></table>
+  </div>
+
+  <!-- TIMER -->
+  <div class="timer-bar">
+    <div class="timer-label-wrap">Cronômetro — 5 minutos</div>
+    <div class="t-btns">
+      <button class="t-btn go" onclick="startTimer()">▶ Iniciar</button>
+      <button class="t-btn" onclick="pauseTimer()">⏸ Pausar</button>
+      <button class="t-btn" onclick="resetTimer()">↺ Reset</button>
+    </div>
+    <div id="timerDisplay" class="">5:00</div>
+    <div class="progress-wrap"><div class="progress-fill" id="pFill" style="width: 100%; background: rgb(212, 185, 106);"></div></div>
+  </div>
+
+  <!-- SAUDAÇÃO -->
+  <div class="saudacao">
+    Excelentíssimo(a) Senhor(a) Juiz(a) Relator(a);<br>
+    Eminentes Membros da Turma Recursal;<br>
+    Nobre Patrono da Parte Contrária;<br>
+    Demais Presentes, boa tarde.
+  </div>
+
+  <!-- CORPO DO DISCURSO -->
+  <div class="doc-body">
+
+    <!-- I. ABERTURA E CONTEXTUALIZAÇÃO DOS FATOS -->
+    <span class="section-marker"><span>I — Contextualização dos Fatos&nbsp;&nbsp;[~50 seg]</span></span>
+
+    <p>Inicio esta sustentação pedindo a Vossas Excelências que considerem, antes dos argumentos jurídicos, a realidade fática que a sentença recorrida deixou de investigar. Os recorrentes residem e administram um edifício construído em época anterior às normas técnicas modernas de conforto acústico, dotado, portanto, de isolamento sonoro estruturalmente deficiente — circunstância incontroversa nos autos. Nesse ambiente, os sons produzidos pela vida cotidiana — o caminhar em piso rígido, o arrastar de móveis, a conversa em volume habitual — propagam-se pelas lajes e paredes com intensidade que, em um imóvel moderno e adequadamente isolado, seria por completo imperceptível ao vizinho do andar inferior.</p>
+
+    <p>É precisamente nesse cenário que o recorrido, Paulo Junior, propôs a presente demanda, atribuindo aos recorrentes a responsabilidade por danos morais decorrentes de suposto excesso de ruídos no período de repouso. A sentença recorrida julgou procedente o pedido. Os recorrentes, com o devido respeito, sustentam que essa decisão não pode prevalecer, e o fazem com fundamento em duas ordens de argumentos, os quais passo a expor.</p>
+
+    <!-- II. CERCEAMENTO DE DEFESA -->
+    <span class="section-marker"><span>II — Cerceamento de Defesa: Indeferimento da Prova Pericial&nbsp;&nbsp;[~1 min 40 seg]</span></span>
+
+    <p>A primeira — e mais grave — mácula da sentença recorrida é o <strong>cerceamento de defesa</strong> decorrente do indeferimento da prova pericial acústica oportunamente requerida pelos recorrentes. Consoante o <span class="norma">artigo 5.º, inciso LV, da Constituição Federal</span>, o contraditório e a ampla defesa constituem garantias fundamentais insuprimíveis, e sua observância não é faculdade do julgador, mas imperativo constitucional. O <span class="norma">artigo 370 do Código de Processo Civil</span> permite ao juiz indeferir provas inúteis ou meramente protelatórias — e somente essas —, mas jamais autoriza o indeferimento de prova que seja determinante ao deslinde da controvérsia.</p>
+
+    <p>No caso em exame, a controvérsia central reside exatamente no caráter <em>excessivo</em> dos ruídos imputados aos recorrentes. Ora, Excelências: o que é excessivo? A percepção subjetiva e isolada do recorrido é suficiente para estabelecer essa premissa? A resposta, com a devida vênia, é negativa. Existem parâmetros técnicos e objetivos para tanto. A <span class="norma">ABNT NBR 10.151</span> fixa os níveis de pressão sonora aceitáveis em ambientes externos de uso residencial, e a <span class="norma">ABNT NBR 10.152</span> estabelece os índices de conforto acústico para edificações. Apenas a perícia seria capaz de aferir, com precisão científica, se os ruídos registrados no apartamento do recorrido superavam esses limites — ou se simplesmente refletiam a precariedade acústica do próprio imóvel.</p>
+
+    <p class="destaque-frase">"Sem a perícia, o julgamento não distinguiu a conduta da recorrente da falha estrutural do edifício — e condenou sem saber o que condenou."</p>
+
+    <p>Essa distinção não é meramente acadêmica: ela determina a existência ou não do ato ilícito. Um prédio antigo, com laje deteriorada, pode transformar um passo descalço em ruído insuportável para o andar inferior. Esse fenômeno não configura conduta ilícita — configura limitação arquitetônica. A perícia teria respondido qual dos dois cenários prevalecia nos autos. Ao indeferi-la sem fundamentação adequada, o juízo de origem privou os recorrentes de seu mais elementar direito de defesa, impondo a nulidade da sentença e a necessária devolução dos autos à origem para a regular instrução do feito.</p>
+
+    <!-- III. AUSÊNCIA DE DANO MORAL -->
+    <span class="section-marker"><span>III — Ausência de Dano Moral Indenizável&nbsp;&nbsp;[~1 min 20 seg]</span></span>
+
+    <p>Sem prejuízo da nulidade ora arguida, e por dever de completude argumentativa, os recorrentes sustentam, em caráter subsidiário, a <strong>ausência de dano moral indenizável</strong>. Com efeito, a responsabilidade civil aquiliana — a que fundamenta o presente pleito — pressupõe, nos termos dos <span class="norma">artigos 186 e 927 do Código Civil</span>, a conjugação de três elementos indissociáveis: conduta ilícita, dano efetivo e nexo causal entre ambos. O ônus de comprovar esses elementos recai integralmente sobre o autor da ação, por força do <span class="norma">artigo 373, inciso I, do Código de Processo Civil</span>.</p>
+
+    <p>Nenhum desses requisitos restou demonstrado nos autos com o rigor que o direito exige. Quanto à conduta ilícita: conforme já exposto, sequer se sabe, ante a ausência de perícia, se os ruídos superavam os padrões normativos aplicáveis. Quanto ao dano moral: a jurisprudência pátria é assente no sentido de que o mero aborrecimento cotidiano, o desconforto decorrente da convivência em coletividade, ou a contrariedade de índole subjetiva não alcançam o patamar de lesão à dignidade da pessoa humana necessário à configuração do dano extrapatrimonial indenizável — esse é o ensinamento consolidado de Sérgio Cavalieri Filho em sua obra <em>Programa de Responsabilidade Civil</em>. O recorrido não acostou aos autos laudo médico, relatório psicológico, registro em livro de ocorrências condominiais, notificação extrajudicial prévia, nem qualquer outro elemento de prova que transcendesse a sua própria narrativa.</p>
+
+    <p>No que diz respeito ao condomínio, a sua responsabilização solidária carece igualmente de respaldo fático e jurídico. Não há nos autos registro de qualquer advertência ou notificação que tenha sido direcionada ao condomínio e por ele descumprida ou ignorada. Não se pode imputar responsabilidade a quem jamais foi formalmente acionado a agir. A solidariedade passiva, na hipótese, não se presume — ela precisa ser demonstrada, e não o foi.</p>
+
+    <!-- IV. PEDIDO -->
+    <div class="pedido">
+      <span class="section-marker" style="margin-top:0; border-top:none; padding-top:0;"><span>IV — Pedido&nbsp;&nbsp;[~30 seg]</span></span>
+      <p>Diante de todo o exposto, requerem os recorrentes a esta egrégia Turma Recursal que, reconhecendo o cerceamento de defesa decorrente do indeferimento da prova pericial acústica, <strong>anule a sentença recorrida</strong> e determine o retorno dos autos ao Juízo de origem para a regular produção da referida prova; ou, caso assim não se entenda, que <strong>reforme a sentença</strong> para julgar improcedentes os pedidos formulados na inicial, ante a ausência de prova do ato ilícito, do dano moral e do nexo causal, nos termos da fundamentação ora expendida.</p>
+    </div>
+
+    <div class="encerramento">
+      Agradeço a atenção de Vossas Excelências. Muito obrigado(a).
+    </div>
+
+  </div><!-- /doc-body -->
+
+  <!-- REFERÊNCIAS -->
+  <div class="referencias">
+    <h2>Referências e Fundamentos Citados</h2>
+
+    <div class="ref-item"><strong>Constituição Federal, art. 5.º, LV</strong> — Garantia do contraditório e da ampla defesa com os meios e recursos a ela inerentes, assegurada a todos os litigantes em processo judicial.</div>
+
+    <div class="ref-item"><strong>Código de Processo Civil (Lei n.º 13.105/2015), art. 370</strong> — Poderes instrutórios do juiz: admissão e indeferimento de provas. O indeferimento é cabível apenas para provas inúteis ou protelatórias, não para provas essenciais.</div>
+
+    <div class="ref-item"><strong>Código Civil (Lei n.º 10.406/2002), arts. 186 e 927</strong> — Responsabilidade civil aquiliana: caracterização do ato ilícito e obrigação de indenizar. Exige conduta, dano e nexo causal, todos comprovados pelo autor (art. 373, I, CPC).</div>
+
+    <div class="ref-item"><strong>ABNT NBR 10.151:2019</strong> — Acústica. Medição e avaliação de níveis de pressão sonora em áreas habitadas. Fixa os limites de ruído admissíveis em ambientes externos de uso residencial, comercial e misto.</div>
+
+    <div class="ref-item"><strong>ABNT NBR 10.152:2017</strong> — Acústica. Níveis de pressão sonora para conforto acústico. Parâmetros técnicos para ambientes internos em edificações residenciais.</div>
+
+    <div class="ref-item"><strong>CAVALIERI FILHO, Sérgio.</strong> <em>Programa de Responsabilidade Civil.</em> 14. ed. São Paulo: Atlas, 2022. — Doutrina consolidada de que o mero dissabor, aborrecimento e contrariedade, ainda que recorrentes, não configuram dano moral indenizável por não atingirem a dignidade da pessoa humana.</div>
+
+    <div class="ref-item"><strong>STJ, REsp n.º 1.819.789</strong> — Reconhecimento de cerceamento de defesa e nulidade de julgamento quando prova essencial à elucidação da controvérsia é indeferida sem fundamentação idônea.</div>
+
+    <div class="ref-item"><strong>STJ, AgInt no AREsp n.º 1.768.220</strong> — Reafirmação do entendimento de que ruídos em condomínio residencial, para gerarem indenização por dano moral, exigem prova robusta de conduta ilícita e de efetivo abalo psíquico ao ofendido, não se presumindo pelo simples incômodo.</div>
+  </div>
+
+  <div class="doc-footer">
+    <span>Recurso Inominado · JEC</span>
+    <span>Caso 4 – O Barulho do Vizinho</span>
+    <span>Recorrentes · 5 min</span>
+  </div>
+
+</div><!-- /shell -->
+
+<script>
+  const TOTAL = 300;
+  let rem = TOTAL, iv = null, on = false;
+
+  function fmt(s){return`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;}
+
+  function ui(){
+    const d=document.getElementById('timerDisplay'),
+          f=document.getElementById('pFill');
+    d.textContent=fmt(rem);
+    f.style.width=(rem/TOTAL*100)+'%';
+    d.classList.remove('warn','crit');
+    if(rem<=30){d.classList.add('crit');f.style.background='#c03030';}
+    else if(rem<=60){d.classList.add('warn');f.style.background='#e08030';}
+    else{f.style.background='#d4b96a';}
+    if(rem===0){clearInterval(iv);on=false;}
+  }
+
+  function startTimer(){if(on||rem===0)return;on=true;iv=setInterval(()=>{rem--;ui();},1000);}
+  function pauseTimer(){clearInterval(iv);on=false;}
+  function resetTimer(){clearInterval(iv);on=false;rem=TOTAL;document.getElementById('timerDisplay').className='';ui();}
+
+  ui();
+</script>
+
+</body></html>
